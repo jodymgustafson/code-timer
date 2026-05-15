@@ -1,0 +1,35 @@
+{
+  "name": "code-timer",
+  "version": "0.1.0",
+  "description": "Helper functions to get the amount of time some code takes to execute",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "tsc -p tsconfig.build.json --watch",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@jest/types": "^30.4.1",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.15.18",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.3.4",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
